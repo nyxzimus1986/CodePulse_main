@@ -1,0 +1,43 @@
+{
+  "name": "Python ML/Data Science",
+  "description": "Machine Learning and Data Science profile",
+  "script_path": "",
+  "working_directory": "",
+  "arguments": [],
+  "environment_vars": {},
+  "python_interpreter": "python",
+  "console_mode": "visible",
+  "restart_on_change": false,
+  "file_patterns": [
+    "*.py",
+    "*.ipynb",
+    "*.csv",
+    "*.json"
+  ],
+  "ignore_patterns": [
+    "__pycache__",
+    "*.pyc",
+    ".git",
+    "data",
+    "models"
+  ],
+  "restart_delay": 0.5,
+  "max_restarts": 3,
+  "restart_window": 60,
+  "auto_install_deps": true,
+  "requirements_file": "",
+  "pre_run_commands": [],
+  "post_run_commands": [],
+  "tags": [
+    "python",
+    "ml",
+    "data-science",
+    "jupyter"
+  ],
+  "created_date": "2025-08-02T04:16:10.093769",
+  "last_used": "2025-08-02T04:16:10.093779",
+  "use_count": 0,
+  "parent_profile": "",
+  "is_template": true,
+  "custom_settings": {}
+}

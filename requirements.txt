@@ -1,0 +1,30 @@
+# Core dependencies
+watchdog>=3.0.0
+
+# System monitoring (optional - for process monitor)
+psutil>=5.9.0
+
+# System tray support (optional)
+pystray>=0.19.4
+Pillow>=10.0.0
+
+# Web dashboard dependencies (optional)
+flask>=2.3.3
+flask-socketio>=5.3.6
+python-socketio>=5.9.0
+python-engineio>=4.7.1
+
+# Advanced features (optional)
+requests>=2.31.0  # For web requests
+colorama>=0.4.6   # For colored terminal output
+
+# Development dependencies (optional)
+pytest>=7.0.0
+pytest-cov>=4.0.0
+PyInstaller>=5.13.0
+setuptools>=65.0.0
+pywin32>=306
+
+# Optional dependencies for enhanced functionality
+# Install these for full feature support:
+# pip install flask flask-socketio requests colorama

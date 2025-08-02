@@ -1,0 +1,258 @@
+[
+  {
+    "id": "first_script",
+    "name": "Hello World",
+    "description": "Run your first script",
+    "icon": "\ud83c\udfaf",
+    "points": 10,
+    "type": "milestone",
+    "rarity": "common",
+    "requirements": {
+      "scripts_run": 1
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.950500",
+    "progress": 100.0,
+    "hidden": false
+  },
+  {
+    "id": "first_restart",
+    "name": "Quick Reload",
+    "description": "Experience your first auto-restart",
+    "icon": "\ud83d\udd04",
+    "points": 15,
+    "type": "milestone",
+    "rarity": "common",
+    "requirements": {
+      "restarts_triggered": 1
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.963678",
+    "progress": 100.0,
+    "hidden": false
+  },
+  {
+    "id": "script_runner_10",
+    "name": "Script Runner",
+    "description": "Run 10 different scripts",
+    "icon": "\u26a1",
+    "points": 50,
+    "type": "milestone",
+    "rarity": "uncommon",
+    "requirements": {
+      "scripts_run": 10
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "script_master_100",
+    "name": "Script Master",
+    "description": "Run 100 scripts",
+    "icon": "\ud83c\udfc6",
+    "points": 200,
+    "type": "milestone",
+    "rarity": "rare",
+    "requirements": {
+      "scripts_run": 100
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "restart_king_50",
+    "name": "Restart King",
+    "description": "Trigger 50 auto-restarts",
+    "icon": "\ud83d\udc51",
+    "points": 150,
+    "type": "milestone",
+    "rarity": "rare",
+    "requirements": {
+      "restarts_triggered": 50
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "early_bird",
+    "name": "Early Bird",
+    "description": "Use CodePulse before 6 AM",
+    "icon": "\ud83c\udf05",
+    "points": 25,
+    "type": "special",
+    "rarity": "uncommon",
+    "requirements": {
+      "special": "early_bird"
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.953039",
+    "progress": 100.0,
+    "hidden": false
+  },
+  {
+    "id": "night_owl",
+    "name": "Night Owl",
+    "description": "Use CodePulse after midnight",
+    "icon": "\ud83e\udd89",
+    "points": 25,
+    "type": "special",
+    "rarity": "uncommon",
+    "requirements": {
+      "special": "night_owl"
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.955871",
+    "progress": 100.0,
+    "hidden": false
+  },
+  {
+    "id": "marathon_session",
+    "name": "Marathon Session",
+    "description": "Keep CodePulse running for 8+ hours",
+    "icon": "\ud83c\udfc3\u200d\u2642\ufe0f",
+    "points": 100,
+    "type": "special",
+    "rarity": "epic",
+    "requirements": {
+      "uptime_hours": 8
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "streak_3",
+    "name": "Getting Started",
+    "description": "Use CodePulse for 3 days in a row",
+    "icon": "\ud83d\udd25",
+    "points": 30,
+    "type": "streak",
+    "rarity": "common",
+    "requirements": {
+      "streak_days": 3
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "streak_7",
+    "name": "Weekly Warrior",
+    "description": "Use CodePulse for 7 days in a row",
+    "icon": "\ud83d\udd25",
+    "points": 75,
+    "type": "streak",
+    "rarity": "uncommon",
+    "requirements": {
+      "streak_days": 7
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "streak_30",
+    "name": "Monthly Master",
+    "description": "Use CodePulse for 30 days in a row",
+    "icon": "\ud83d\udd25",
+    "points": 300,
+    "type": "streak",
+    "rarity": "legendary",
+    "requirements": {
+      "streak_days": 30
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "error_hunter",
+    "name": "Error Hunter",
+    "description": "Fix 25 errors caught by monitoring",
+    "icon": "\ud83d\udc1b",
+    "points": 100,
+    "type": "special",
+    "rarity": "rare",
+    "requirements": {
+      "errors_fixed": 25
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "file_watcher",
+    "name": "File Watcher",
+    "description": "Monitor 1000 file changes",
+    "icon": "\ud83d\udc41\ufe0f",
+    "points": 75,
+    "type": "milestone",
+    "rarity": "uncommon",
+    "requirements": {
+      "files_monitored": 1000
+    },
+    "unlocked": false,
+    "unlock_date": null,
+    "progress": 0.0,
+    "hidden": false
+  },
+  {
+    "id": "konami_code",
+    "name": "Secret Code",
+    "description": "You found the secret!",
+    "icon": "\ud83c\udfae",
+    "points": 500,
+    "type": "hidden",
+    "rarity": "legendary",
+    "requirements": {
+      "special": "konami_code"
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.957791",
+    "progress": 100.0,
+    "hidden": true
+  },
+  {
+    "id": "speed_demon",
+    "name": "Speed Demon",
+    "description": "Trigger 10 restarts in under 1 minute",
+    "icon": "\ud83d\udca8",
+    "points": 50,
+    "type": "special",
+    "rarity": "rare",
+    "requirements": {
+      "special": "speed_demon"
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.959416",
+    "progress": 100.0,
+    "hidden": false
+  },
+  {
+    "id": "perfectionist",
+    "name": "Perfectionist",
+    "description": "Run 50 scripts without any errors",
+    "icon": "\u2728",
+    "points": 200,
+    "type": "special",
+    "rarity": "epic",
+    "requirements": {
+      "special": "perfectionist"
+    },
+    "unlocked": true,
+    "unlock_date": "2025-08-02T04:13:36.960873",
+    "progress": 100.0,
+    "hidden": false
+  }
+]

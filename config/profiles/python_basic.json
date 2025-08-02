@@ -1,0 +1,36 @@
+{
+  "name": "Python Basic",
+  "description": "Basic Python script profile",
+  "script_path": "",
+  "working_directory": "",
+  "arguments": [],
+  "environment_vars": {},
+  "python_interpreter": "python",
+  "console_mode": "hidden",
+  "restart_on_change": true,
+  "file_patterns": [
+    "*.py"
+  ],
+  "ignore_patterns": [
+    "__pycache__",
+    "*.pyc",
+    ".git"
+  ],
+  "restart_delay": 0.5,
+  "max_restarts": 10,
+  "restart_window": 60,
+  "auto_install_deps": false,
+  "requirements_file": "",
+  "pre_run_commands": [],
+  "post_run_commands": [],
+  "tags": [
+    "python",
+    "basic"
+  ],
+  "created_date": "2025-08-02T04:16:10.090493",
+  "last_used": "2025-08-02T04:16:10.090570",
+  "use_count": 0,
+  "parent_profile": "",
+  "is_template": true,
+  "custom_settings": {}
+}

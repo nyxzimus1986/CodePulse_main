@@ -1,0 +1,46 @@
+{
+  "name": "Python Web App",
+  "description": "Python web application profile (Flask/Django)",
+  "script_path": "",
+  "working_directory": "",
+  "arguments": [],
+  "environment_vars": {
+    "FLASK_ENV": "development",
+    "DJANGO_DEBUG": "True"
+  },
+  "python_interpreter": "python",
+  "console_mode": "visible",
+  "restart_on_change": true,
+  "file_patterns": [
+    "*.py",
+    "*.html",
+    "*.css",
+    "*.js"
+  ],
+  "ignore_patterns": [
+    "__pycache__",
+    "*.pyc",
+    ".git",
+    "node_modules",
+    "static"
+  ],
+  "restart_delay": 1.0,
+  "max_restarts": 10,
+  "restart_window": 60,
+  "auto_install_deps": false,
+  "requirements_file": "",
+  "pre_run_commands": [],
+  "post_run_commands": [],
+  "tags": [
+    "python",
+    "web",
+    "flask",
+    "django"
+  ],
+  "created_date": "2025-08-02T04:16:10.091994",
+  "last_used": "2025-08-02T04:16:10.092004",
+  "use_count": 0,
+  "parent_profile": "",
+  "is_template": true,
+  "custom_settings": {}
+}

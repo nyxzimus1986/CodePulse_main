@@ -1,0 +1,39 @@
+{
+  "name": "Node.js Basic",
+  "description": "Basic Node.js application profile",
+  "script_path": "",
+  "working_directory": "",
+  "arguments": [],
+  "environment_vars": {},
+  "python_interpreter": "node",
+  "console_mode": "hidden",
+  "restart_on_change": true,
+  "file_patterns": [
+    "*.js",
+    "*.json"
+  ],
+  "ignore_patterns": [
+    "node_modules",
+    ".git",
+    "dist",
+    "build"
+  ],
+  "restart_delay": 0.5,
+  "max_restarts": 10,
+  "restart_window": 60,
+  "auto_install_deps": false,
+  "requirements_file": "",
+  "pre_run_commands": [],
+  "post_run_commands": [],
+  "tags": [
+    "nodejs",
+    "javascript",
+    "basic"
+  ],
+  "created_date": "2025-08-02T04:16:10.125356",
+  "last_used": "2025-08-02T04:16:10.125370",
+  "use_count": 0,
+  "parent_profile": "",
+  "is_template": true,
+  "custom_settings": {}
+}

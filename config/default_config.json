@@ -1,0 +1,21 @@
+{
+  "monitoring": {
+    "debounce_time": 1.0,
+    "recursive_watch": true,
+    "file_extensions": [".py"]
+  },
+  "process": {
+    "restart_delay": 0.5,
+    "shutdown_timeout": 5.0
+  },
+  "gui": {
+    "window_width": 800,
+    "window_height": 600,
+    "theme": "default"
+  },
+  "logging": {
+    "level": "INFO",
+    "max_log_files": 5,
+    "max_log_size_mb": 10
+  }
+}
